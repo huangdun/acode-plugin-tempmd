@@ -1,0 +1,25 @@
+{
+  "name": "acode-plugin-tempmd",
+  "version": "0.1.0",
+  "description": "Publish an Acode static project to an unlisted, expiring temp.md preview URL.",
+  "type": "module",
+  "repository": "https://github.com/huangdun/acode-plugin-tempmd.git",
+  "author": "Dun Huang",
+  "license": "MIT",
+  "dependencies": {
+    "acode-plugin-types": "^1.12.9"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jszip": "^3.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "scripts": {
+    "build": "npm run typecheck && node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && node esbuild.config.mjs",
+    "prepack": "npm run check"
+  }
+}

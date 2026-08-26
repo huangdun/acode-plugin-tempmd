@@ -1,0 +1,28 @@
+{
+  "$schema": "https://acode.app/schema/plugin/v0.1.0.json",
+  "id": "com.tempmd.preview",
+  "name": "temp.md Preview",
+  "main": "main.js",
+  "version": "0.1.0",
+  "readme": "readme.md",
+  "changelogs": "changelog.md",
+  "repository": "https://github.com/huangdun/acode-plugin-tempmd.git",
+  "icon": "icon.png",
+  "files": [],
+  "minVersionCode": 1005,
+  "license": "MIT",
+  "keywords": [
+    "temporary preview",
+    "static website",
+    "share",
+    "publish",
+    "temp.md"
+  ],
+  "price": 0,
+  "permissions": [],
+  "author": {
+    "name": "Dun Huang",
+    "email": "",
+    "github": "huangdun"
+  }
+}
